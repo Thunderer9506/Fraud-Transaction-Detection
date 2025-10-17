@@ -33,24 +33,10 @@ Designed to give analysts and stakeholders a quick, actionable view of fraud pat
 
 ---
 
-## Files the app expects (to enable full features)
+## Files the Detection page use
 
 - model.pkl — serialized trained model (placed in project root). The Detection page uses this to predict.
-- evaluation.json / evaluation.pkl (optional) — model evaluation results used to populate the "Model Evaluation Metrics" section.
-
-Recommended evaluation keys (JSON example):
-```json
-{
-  "accuracy": 0.9987,
-  "precision": 0.75,
-  "recall": 0.62,
-  "f1": 0.68,
-  "roc_auc": 0.95,
-  "confusion_matrix": [[1730000, 5000], [9000, 14000]]
-}
-```
-
-Accepted formats: JSON, PKL, CSV (CSV can represent the confusion matrix).
+- evaluation.pkl — model evaluation results used to populate the "Model Evaluation Metrics" section.
 
 ---
 
